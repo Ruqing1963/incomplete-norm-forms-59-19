@@ -65,6 +65,11 @@ c56dcf7e80fdf754041fb38affedeaaf588650933bfb9059a4e31a7c4f477107  code/bellman_i
 The repository stores all files byte-for-byte (`.gitattributes` disables line-ending conversion), so the
 digests can be checked with `sha256sum` after cloning.
 
+## License
+
+Source code (`*.cpp`, `*.py`) is released under the MIT License. The paper, its figures and the output and
+certificate files are released under CC BY 4.0. See `LICENSE` and `LICENSE-CC-BY-4.0`.
+
 ## Status
 
 The computation has not yet been repeated with a second, independently written interval program, and the

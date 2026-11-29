@@ -1,0 +1,7 @@
+﻿varpi = 0.322250  (1/varpi = 3.10318),  t = 0.033250;  N12=256 N34=256 inner=128 mid=56 maxlev=1 tol=1e-07
+  Buchstab function on [3,5], interval enclosure: 0.560819 <= w <= 0.564386   (constants used: 0.5607, 0.56445)
+  A_high forward     <= 0.08615      [3.95e+08 boxes, 1028s]
+  A_low  forward     <= 0.10631      [2.6e+08 boxes, 1469s]
+  J1 stop            <= 0.40312
+  K  cellwise min    <= 0.41117    (stop everywhere 0.59693;  forward+reversal everywhere 0.51842)
+  TOTAL              <= 1.00674      [2.16e+09 boxes, 2061s]

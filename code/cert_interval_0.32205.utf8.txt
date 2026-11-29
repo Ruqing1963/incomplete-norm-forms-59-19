@@ -1,0 +1,8 @@
+varpi = 0.32205 (exact double), t in [0.033849999999999818, 0.033850000000000054]
+grids: N12=256 N34=256 inner=128 mid=56 maxlev(K)=1 tol=1e-07 NK=192x256 maxlev(A)=2 NJ=4000 threads=16
+Buchstab function: maximiser of (1+log(u-1))/u in [2.7632, 2.7633], max <= 0.567163815; on [3,5]: 0.560819421 <= w <= 0.564385727 (constants used 0.5607, 0.56445)
+  J1 stop            <= 0.400807      [0s]
+  A_high forward     <= 0.080661      [3.94e+08 boxes, 7651s]
+  A_low  forward     <= 0.102249      [2.98e+08 boxes, 10445s]
+  K  cellwise min    <= 0.398565    (stop everywhere 0.591171;  forward+reversal everywhere 0.490717)  [1.51e+09 boxes, 15207s]
+  TOTAL              <= 0.982282      (upper bound, rounded up: 0.98228199275896577)   [15207s]

@@ -1,0 +1,7 @@
+__pycache__/
+*.exe
+*.aux
+*.log
+*.out
+*.toc
+*.blg

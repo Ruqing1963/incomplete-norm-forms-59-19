@@ -1,0 +1,7 @@
+1. succ/pred (U, D) against nextafter: 20000015 values, 0 failures so far
+2. interval + - * / against binary128: 5000000 operand pairs (incl. subnormals), 0 failures so far
+3. ilogp against logq: 3000000 arguments, largest relative width 9.07e-15, 0 failures so far
+   (one sum of 10^6 terms: upward sum / exact sum - 1 = 8.144e-11)
+4. upward accumulation against binary128: 20000000 additions, 0 failures so far
+5. Buchstab function: bracket verified = 1, [3,5] enclosure [0.560819421, 0.564385727]; table spot-checks done, 0 failures in all
+RESULT: all tests passed

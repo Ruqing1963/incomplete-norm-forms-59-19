@@ -1,0 +1,58 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{FM}
+Kevin Ford and James Maynard, \emph{On the theory of prime producing sieves},
+  2024, Preprint, arXiv:2407.14368.
+
+\bibitem{FI}
+John Friedlander and Henryk Iwaniec, \emph{The polynomial {$X^2+Y^4$} captures
+  its primes}, Ann. of Math. (2) \textbf{148} (1998), 945--1040.
+
+\bibitem{Har96}
+Glyn Harman, \emph{On the distribution of {$\alpha p$} modulo one {II}}, Proc.
+  London Math. Soc. (3) \textbf{72} (1996), 241--260.
+
+\bibitem{HarBook}
+\bysame, \emph{Prime-detecting sieves}, London Mathematical Society Monographs
+  Series, vol.~33, Princeton University Press, Princeton, NJ, 2007.
+
+\bibitem{HB}
+D.~R. Heath-Brown, \emph{Primes represented by {$x^3+2y^3$}}, Acta Math.
+  \textbf{186} (2001), 1--84.
+
+\bibitem{HBJ}
+D.~R. Heath-Brown and Chaohua Jia, \emph{The distribution of {$\alpha p$}
+  modulo one}, Proc. London Math. Soc. (3) \textbf{84} (2002), 79--104.
+
+\bibitem{IEEE}
+{IEEE Computer Society}, \emph{{IEEE} standard for floating-point arithmetic},
+  2019, IEEE Std 754-2019.
+
+\bibitem{Jia}
+Chaohua Jia, \emph{On the distribution of {$\alpha p$} modulo one ({II})}, Sci.
+  China Ser. A \textbf{43} (2000), 703--721.
+
+\bibitem{Li}
+Runbo Li, \emph{On prime-producing sieves and distribution of {$\alpha
+  p-\beta$} mod {$1$}}, 2025, Preprint, arXiv:2504.13195v3.
+
+\bibitem{Mat}
+Kaisa Matom\"aki, \emph{The distribution of {$\alpha p$} modulo one}, Math.
+  Proc. Cambridge Philos. Soc. \textbf{147} (2009), 267--283.
+
+\bibitem{May}
+James Maynard, \emph{Primes represented by incomplete norm forms}, Forum Math.
+  Pi \textbf{8} (2020), e3, 128 pp.
+
+\bibitem{Tucker}
+Warwick Tucker, \emph{Validated numerics: a short introduction to rigorous
+  computations}, Princeton University Press, Princeton, NJ, 2011.
+
+\end{thebibliography}
